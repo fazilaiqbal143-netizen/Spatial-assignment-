@@ -18,6 +18,9 @@ A publicly available spatial transcriptomics dataset was used:
  1. Scanpy Analysis (Google Colab)
 
 The dataset was analyzed using Scanpy in Google Colab. Basic preprocessing steps including normalization and log transformation were applied. Spatial visualization was generated using built-in plotting functions.
+
+
+
 2. Galaxy Workflow
 
 Galaxy platform was used to demonstrate bioinformatics workflow execution. Dataset upload, preprocessing, and visualization steps were performed using available tools.
@@ -32,13 +35,19 @@ Results
 1: Scanpy Code Execution
 
 Shows successful execution of Scanpy code in Google Colab
+<img width="720" height="967" alt="Screenshot_20260425-115140" src="https://github.com/user-attachments/assets/2b584443-0585-4624-81a0-81611d747356" />
+
 2: Spatial Gene Expression Plot
 
 Displays spatial distribution of gene expression across tissue section.
+<img width="714" height="449" alt="Screenshot_20260425-115149" src="https://github.com/user-attachments/assets/3b547c29-2bd5-45a9-840d-ae46208f77b7" />
 
 3: Galaxy Dataset Upload
 
 Dataset successfully uploaded to Galaxy platform.l
+<img width="720" height="483" alt="Screenshot_20260425-120923" src="https://github.com/user-attachments/assets/26e4167e-f877-4298-abc2-9d812f82edc8" />
+
+
 4: Tool Selection in Galaxy
 
 Demonstrates selection of analysis tool in Galaxy interface.
