@@ -53,6 +53,7 @@ Dataset successfully uploaded to Galaxy platform.l
 Demonstrates selection of analysis tool in Galaxy interface.
 
  5: Galaxy Tool Output
+<img width="720" height="319" alt="Screenshot_20260426-103248" src="https://github.com/user-attachments/assets/fe2ea0d4-da7b-4af8-856b-99254921dbd3" />
 
 Shows successful execution of tool and generated output.
 
@@ -66,6 +67,8 @@ Shows attempt to use SpatialData Plot tool, which requires specific dataset form
 
 8.Xenium Dataset Visualization
 Represents high-resolution spatial gene expression from Xenium platform.
+<img width="300" height="168" alt="images" src="https://github.com/user-attachments/assets/a57803ed-f698-47cc-9da9-c3e0b63cae3b" />
+
 
 Discussion
 The Scanpy analysis successfully generated spatial gene expression maps, demonstrating the spatial distribution of transcriptomic data. Galaxy workflows illustrated how bioinformatics tools can be used for data processing, although some advanced spatial tools require specific input formats. Xenium data highlighted advancements in spatial resolution at the single-cell level.
